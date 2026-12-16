@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>INO Mag — Colline Delon</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="dc-lite.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0000ff}
+a{color:#ffffff;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+.row,.card .ct{transition:padding .15s}
+.row:hover,.row:focus-visible,.card:hover .ct,.card:focus-visible .ct{padding-left:12px!important;text-decoration:none;outline:none}
+.row:hover span:first-child::before,.row:focus-visible span:first-child::before,.card:hover .ct span:first-child::before,.card:focus-visible .ct span:first-child::before{content:"> "}
+.card:hover{text-decoration:none}
+@media (hover:hover) and (pointer:fine){.fx-root,.fx-root a,.fx-root h1,.fx-root button,.fx-root input,.fx-root textarea{cursor:none!important}}
+@media not ((hover:hover) and (pointer:fine)){.fx{display:none}}
+.fx{position:absolute;left:0;top:0;pointer-events:none;opacity:0;will-change:transform;z-index:3}
+.cur{width:24px;height:24px;margin:-12px 0 0 -12px;font:400 40px/24px 'IBM Plex Mono',monospace;text-align:center;color:#fff;text-shadow:0 0 1px #0000ff,0 0 2px #0000ff}
+.cur span{display:block;transition:transform .2s}.cur.on-link span{transform:scale(1.8) rotate(45deg)}
+.fx-root>header,.fx-root>main,.mq{position:relative;z-index:1}
+.pt{position:absolute;z-index:0;pointer-events:none;line-height:1;opacity:0;animation:drift linear infinite}
+@keyframes drift{0%{transform:translateY(40px);opacity:0}20%,80%{opacity:.35}100%{transform:translateY(-100px);opacity:0}}
+.mq-track{animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.pt{animation:none;opacity:.3}.mq-track{animation:none}}
+.spot{width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,0) 65%);transition:opacity .3s}
+.trail{font-size:14px;line-height:1;margin:-7px 0 0 -4px}
+.cols{display:flex;gap:40px clamp(32px,5vw,80px)}
+@media (max-width:899px){.cols{flex-direction:column}.cols>*{flex:none!important;max-width:none!important;width:100%}}
+input,textarea{font:inherit;color:#fff;background:transparent;border:0;border-bottom:1px solid #fff;padding:12px 0;outline:none;width:100%;box-sizing:border-box;border-radius:0}
+input::placeholder,textarea::placeholder{color:#c7c7ff}input:focus,textarea:focus{border-bottom-width:2px}
+.rv-on .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv-on .rv.in{opacity:1;transform:none}
+.rv-on h2.rv>span:nth-child(3){transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .3s}
+.rv-on h2.rv.in>span:nth-child(3){transform:none}
+.rv-on .card.rv>div:first-child{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1);transition-delay:calc(var(--d,0s) + .15s)}
+.rv-on .card.rv.in>div:first-child{clip-path:inset(0)}
+.rv-on .card.rv:hover>div:first-child{transform:scale(1.02)}
+.card>div:first-child{transition:transform .4s}
+.lg{display:flex;flex-direction:column;gap:28px}
+.lg-r{display:grid;grid-template-columns:minmax(0,240px) 1fr;gap:24px;align-items:center}
+.lg-k{font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.lg-k::before{content:"> "}
+.lg-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:28px 56px}
+.lg-t{margin:0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;font-size:11px}
+.lg-b{position:relative}
+.lg-b img{display:block;width:100%;height:100%;object-fit:contain}
+.lg-t figcaption{white-space:nowrap}
+@media (max-width:699px){.lg-r{grid-template-columns:1fr;gap:14px}}
+
+.mag{--pw:min(380px,42vw);--ph:calc(var(--pw) * 1.4144);perspective:2400px;width:calc(var(--pw) * 2);height:var(--ph);padding:24px 0}
+.book{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:translateX(var(--shift,-25%)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.sheet{position:absolute;left:50%;top:0;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;transition:transform 1.1s cubic-bezier(.6,.05,.25,1),z-index 0s .55s;z-index:calc(10 - var(--k));cursor:pointer}
+.sheet.on{transform:rotateY(-180deg);z-index:calc(10 + var(--k))}
+.sheet.nx:not(.on):hover{transform:rotateY(-16deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fff;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,60,.45)}
+.face img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;pointer-events:none}
+.face.b{transform:rotateY(180deg)}
+.face.f::after,.face.b::after{content:"";position:absolute;inset:0;pointer-events:none}
+.face.f::after{background:linear-gradient(90deg,rgba(0,0,0,.18),rgba(0,0,0,0) 8%)}
+.face.b::after{background:linear-gradient(270deg,rgba(0,0,0,.18),rgba(0,0,0,0) 8%)}
+.ink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.magctl button{font:inherit;color:#fff;background:none;border:0;padding:12px 8px;min-height:44px}
+.magctl button:disabled{opacity:.35}
+.magctl button:not(:disabled):hover{text-decoration:underline;text-underline-offset:4px}
+@media (prefers-reduced-motion:reduce){.book,.sheet{transition:none}}
+
+</style>
+</helmet>
+<div class="fx-root" ref="{{ rootRef }}" onMouseMove="{{ move }}" onMouseLeave="{{ leave }}" style="position: relative; overflow: hidden; background: #0000ff; color: #ffffff; font-family: 'IBM Plex Mono', monospace; font-weight: 300; display: flex; flex-direction: column; gap: clamp(24px, 4vw, 40px); box-sizing: border-box; padding: clamp(20px, 3vw, 32px) clamp(20px, 4vw, 56px)">
+  <sc-for list="{{ particles }}" as="p" hint-placeholder-count="0"><span class="pt" style="{{ p.style }}" aria-hidden="true">{{ p.char }}</span></sc-for>
+  <header class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; font-size: 14px; border-bottom: 1px solid #ffffff; padding-bottom: 16px">
+    <a href="index.html" style="font-weight: 400; padding: 12px 0">Colline Delon</a>
+    <nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 0 24px">
+      <a href="apropos.html" style="padding: 12px 0">[01] ./à-propos</a>
+      <a href="projets.html" aria-current="page" style="padding: 12px 0; text-decoration: underline; text-underline-offset: 4px">[02] ./projets</a>
+      <a href="contact.html" style="padding: 12px 0">[03] ./contact</a>
+    </nav>
+  </header>
+
+  <main aria-labelledby="titre" style="display: flex; flex-direction: column; gap: clamp(28px, 3.5vw, 48px); container-type: inline-size">
+    <div class="rv" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; font-size: 13px">
+      <a href="projets.html" style="padding: 8px 0">&lt;- ./projets</a>
+      <span style="padding: 8px 0">03 — INO Mag n°1 · février 2026</span>
+    </div>
+    <h1 id="titre" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0">INO Mag n°1 — le magazine du BUT Info-Com INO</h1>
+    <figure class="rv" style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 18px">
+      <div class="mag" ref="{{ magRef }}">
+        <div class="book" aria-live="polite">
+          <div class="sheet" style="--k: 0"><div class="face f"><img src="assets/9e30e87709f49e4f2bef4238fc116553.jpg" alt="Couverture d’INO Mag n°1 : les lettres BUT INFO COM INO en blanc sur un dégradé corail" draggable="false"><canvas class="ink" aria-hidden="true"></canvas></div><div class="face b"><img src="assets/613665711db6f5c80b637942f222f6a3.jpg" alt="Page 2" draggable="false"></div></div>
+          <div class="sheet" style="--k: 1"><div class="face f"><img src="assets/bf94af12d63bc985a54b457dffc5554c.jpg" alt="Page 3 : édito" draggable="false"></div><div class="face b"><img src="assets/938768b7c025bec2083afa2528cb2d3a.jpg" alt="Page 4" draggable="false"></div></div>
+          <div class="sheet" style="--k: 2"><div class="face f"><img src="assets/73d35229e8a7554527171ab521d98c55.jpg" alt="Page 5 : sommaire" draggable="false"></div><div class="face b"><img src="assets/b0e194552f60d7fc6b86b01cdadab95e.jpg" alt="Page 6 : En INO, on apprend quoi ?" draggable="false"></div></div>
+          <div class="sheet" style="--k: 3"><div class="face f"><img src="assets/215f655953b4a74521dbd693f350c4e2.jpg" alt="Page 7 : nos compétences" draggable="false"></div><div class="face b"><img src="assets/1579af0a3460447730562f5ebbd68ccb.jpg" alt="Page 8 : Et après ?" draggable="false"></div></div>
+        </div>
+      </div>
+      <div class="magctl" style="display: flex; align-items: center; gap: 8px; font-size: 14px">
+        <button type="button" class="mprev" aria-label="Page précédente">[&lt;-]</button>
+        <span class="mlab" style="min-width: 13ch; text-align: center">couverture</span>
+        <button type="button" class="mnext" aria-label="Page suivante">[-&gt;]</button>
+      </div>
+      <div style="width: min(72%, 740px); border-top: 1px solid #ffffff"></div>
+      <figcaption style="font-size: clamp(14px, 1.8vw, 22px); text-align: center">INO Mag n°1 — un magazine où la data, la communication et l’innovation se rencontrent</figcaption>
+      <span aria-hidden="true" style="font-size: 12px; opacity: .75">[ cliquez sur une page pour la tourner · extrait des 8 premières pages ]</span>
+    </figure>
+    <div class="cols">
+      <aside class="rv" style="flex: 0 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px">
+        <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Fiche projet</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[i]</span></h2>
+        <div><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #ffffff"><span>type</span><span style="text-align: right">Magazine — 1<sup>re</sup> édition</span></div><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #ffffff"><span>format</span><span style="text-align: right">Projet de classe</span></div><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #ffffff"><span>parution</span><span style="text-align: right">Février 2026 · portes ouvertes</span></div><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #ffffff"><span>rôle</span><span style="text-align: right">Responsable du pôle créatif</span></div><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #ffffff; border-bottom: 1px solid #ffffff"><span>outil</span><span style="text-align: right">InDesign</span></div></div>
+      </aside>
+      <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 40px; font-size: 15px; line-height: 1.6">
+        <section class="rv" style="--d: 0.10s; display: flex; flex-direction: column; gap: 12px">
+          <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Contexte</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[01]</span></h2>
+          <p style="margin: 0">Voici la première édition d’<b>INO Mag</b>, le magazine de la formation BUT Info-Com, parcours INO. Toute la promotion de 2<sup>e</sup> année y a participé : nous devions rédiger les articles et <b>présenter la formation aux futurs élèves</b>, à l’occasion des portes ouvertes.</p>
+          <p style="margin: 0">Au fil de 40 pages : la formation et ses débouchés, les projets phares des étudiants, des témoignages de stages et d’anciens élèves, des regards croisés sur l’IA générative, et un INO Game pour finir.</p>
+        </section>
+        <section class="rv" style="--d: 0.16s; display: flex; flex-direction: column; gap: 12px">
+          <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Mon rôle</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[02]</span></h2>
+          <p style="margin: 0">Dans ce projet de classe, j’étais <b>responsable du pôle créatif</b> :</p>
+          <div><div class="rv" style="--d: 0.00s; display: flex; gap: 16px; padding: 14px 0; border-top: 1px solid #ffffff"><span aria-hidden="true" style="white-space: nowrap">[a]</span><span style="display: flex; flex-direction: column; gap: 4px"><b style="font-weight: 600">Diriger les équipes</b><span style="font-size: 13px">Coordonner les étudiants chargés de la mise en page pour que chaque rubrique avance au même rythme.</span></span></div><div class="rv" style="--d: 0.08s; display: flex; gap: 16px; padding: 14px 0; border-top: 1px solid #ffffff"><span aria-hidden="true" style="white-space: nowrap">[b]</span><span style="display: flex; flex-direction: column; gap: 4px"><b style="font-weight: 600">Harmoniser le graphisme</b><span style="font-size: 13px">Garder une cohérence visuelle sur tout le numéro, écrit et mis en page à plusieurs mains.</span></span></div><div class="rv" style="--d: 0.16s; display: flex; gap: 16px; padding: 14px 0; border-top: 1px solid #ffffff; border-bottom: 1px solid #ffffff"><span aria-hidden="true" style="white-space: nowrap">[c]</span><span style="display: flex; flex-direction: column; gap: 4px"><b style="font-weight: 600">Concevoir la couverture</b><span style="font-size: 13px">La page de garde : les lettres BUT INFO COM INO en blanc sur un dégradé corail, réalisée sur InDesign.</span></span></div></div>
+        </section>
+        <section class="rv" style="--d: 0.22s; display: flex; flex-direction: column; gap: 12px">
+          <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Compétences mobilisées</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[03]</span></h2>
+          <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px"><li class="rv" style="--d: 0.00s; border: 1px solid #ffffff; padding: 8px 14px">Direction artistique</li><li class="rv" style="--d: 0.04s; border: 1px solid #ffffff; padding: 8px 14px">Design éditorial</li><li class="rv" style="--d: 0.08s; border: 1px solid #ffffff; padding: 8px 14px">Mise en page · PAO</li><li class="rv" style="--d: 0.12s; border: 1px solid #ffffff; padding: 8px 14px">InDesign</li><li class="rv" style="--d: 0.16s; border: 1px solid #ffffff; padding: 8px 14px">Harmonisation graphique</li><li class="rv" style="--d: 0.20s; border: 1px solid #ffffff; padding: 8px 14px">Typographie</li><li class="rv" style="--d: 0.24s; border: 1px solid #ffffff; padding: 8px 14px">Gestion d’équipe</li><li class="rv" style="--d: 0.28s; border: 1px solid #ffffff; padding: 8px 14px">Coordination de projet</li><li class="rv" style="--d: 0.32s; border: 1px solid #ffffff; padding: 8px 14px">Travail collaboratif</li></ul>
+        </section>
+      </div>
+    </div>
+    <section style="display: flex; flex-direction: column; gap: 28px">
+      <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Cadre du projet</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[04]</span></h2>
+      <div class="lg"><div class="lg-r"><span class="lg-k">établissement</span><div class="lg-row"><figure class="lg-t" style="--i: 0" data-k="iut"><div class="lg-b" style="width: 68px; height: 64px"><img src="assets/2ea752beb392314099603647fafb5378.png" alt="IUT Paul Sabatier" loading="lazy" draggable="false"></div><figcaption>IUT Paul Sabatier</figcaption></figure><figure class="lg-t" style="--i: 1" data-k="ut3"><div class="lg-b" style="width: 126px; height: 35px"><img src="assets/2dfcca74ca870f5233a818764af52c4b.png" alt="Université Toulouse III" loading="lazy" draggable="false"></div><figcaption>Université Toulouse III</figcaption></figure></div></div></div>
+    </section>
+    <a class="row rv" href="projets.html" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #ffffff; border-bottom: 1px solid #ffffff; font-size: 15px"><span>retour aux projets</span><span aria-hidden="true">[01]</span></a>
+  </main>
+
+  <div class="fx spot" ref="{{ spotRef }}" aria-hidden="true"></div>
+  <sc-for list="{{ trail }}" as="t" hint-placeholder-count="0"><span class="fx trail" ref="{{ t.ref }}" aria-hidden="true"></span></sc-for>
+  <div class="fx cur" ref="{{ curRef }}" aria-hidden="true"><span>*</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2000}}'>
+// "Projets" in the FIGlet 3-D font (asciiart.fr), same character size as the home title
+const ART = [" *******                     **           **          ", "/**////**                   //           /**          ", "/**   /** ******  ******     **  *****  ******  ******", "/******* //**//* **////**   /** **///**///**/  **//// ", "/**////   /** / /**   /**   /**/*******  /**  //***** ", "/**       /**   /**   /** **/**/**////   /**   /////**", "/**      /***   //****** //*** //******  //**  ****** ", "//       ///     //////   ///   //////    //  //////  "];
+const FINAL = ART.join('\n');
+const COLS = ART[0].length;
+const GLYPHS = '!<>-_\\/[]{}=+*^?#;:01ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const FRAMES = 20;
+const TRAIL = 14;
+const pick = () => GLYPHS[Math.floor(Math.random() * GLYPHS.length)];
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { text: FINAL };
+    this.mouse = { x: 0, y: 0, inside: false };
+    this.pts = Array.from({ length: TRAIL }, () => ({ x: 0, y: 0 }));
+    this.els = [];
+    const rnd = (a, b) => a + Math.random() * (b - a);
+    this.particles = Array.from({ length: 36 }, () => ({
+      char: pick(),
+      style: { left: `${rnd(0, 98)}%`, top: `${rnd(0, 95)}%`, fontSize: `${Math.round(rnd(10, 22))}px`, animationDuration: `${rnd(8, 18)}s`, animationDelay: `-${rnd(0, 18)}s` },
+    }));
+    this.trail = this.pts.map((_, i) => ({ ref: (el) => { this.els[i] = el; if (el) el.textContent = pick(); } }));
+    this.magRef = (el) => { if (el && el !== this.magEl) { this.magEl = el; this.initMag(el); } };
+    this.rootRef = (el) => { this.root = el; };
+    this.curRef = (el) => { this.cur = el; };
+    this.spotRef = (el) => { this.spot = el; };
+    this.move = (e) => this.onMove(e);
+    this.leave = () => this.onLeave();
+    this.send = (e) => e.preventDefault(); // mockup: nothing is sent
+  }
+  // scroll reveal: elements marked .rv slide in once they enter the view; the title scrambles as it appears
+  setupReveal() {
+    const root = this.root;
+    if (!root || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    root.classList.add('rv-on');
+    this.io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      this.io.unobserve(e.target);
+      if (e.target.tagName === 'H1') this.scramble();
+    }), { threshold: 0.12 });
+    root.querySelectorAll('.rv').forEach((el) => this.io.observe(el));
+  }
+  componentDidMount() {
+    this.setupReveal();
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let tick = 0;
+    const step = () => {
+      tick++;
+      const m = this.mouse;
+      this.pts.forEach((p, i) => {
+        const lead = i === 0 ? m : this.pts[i - 1];
+        p.x += (lead.x - p.x) * 0.35;
+        p.y += (lead.y - p.y) * 0.35;
+        const el = this.els[i];
+        if (!el) return;
+        const dist = Math.hypot(m.x - p.x, m.y - p.y);
+        el.style.opacity = m.inside ? String((1 - i / TRAIL) * 0.9 * Math.min(1, dist / 24)) : '0';
+        el.style.transform = `translate(${p.x}px, ${p.y}px)`;
+        if ((tick + i) % 5 === 0) el.textContent = pick();
+      });
+      this.raf = requestAnimationFrame(step);
+    };
+    this.raf = requestAnimationFrame(step);
+  }
+  initMag(el) {
+    const book = el.querySelector('.book');
+    const sheets = [...el.querySelectorAll('.sheet')];
+    const fig = el.parentElement;
+    const prev = fig.querySelector('.mprev'), next = fig.querySelector('.mnext'), lab = fig.querySelector('.mlab');
+    const N = sheets.length; let cur = 0; let rx = 0, ry = 0;
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const LAB = (c) => c === 0 ? 'couverture' : c === N ? `p. ${2 * N} · fin` : `p. ${String(2 * c).padStart(2, '0')}–${String(2 * c + 1).padStart(2, '0')}`;
+    const show = () => {
+      sheets.forEach((s, i) => { s.classList.toggle('on', i < cur); s.classList.toggle('nx', i === cur); });
+      // closed: cover centred; open: spread centred; last page turned: back cover centred
+      book.style.setProperty('--shift', cur === 0 ? '-25%' : cur === N ? '25%' : '0%');
+      prev.disabled = cur === 0; next.disabled = cur === N; lab.textContent = LAB(cur);
+    };
+    const go = (d) => { cur = Math.max(0, Math.min(N, cur + d)); show(); };
+    sheets.forEach((s, i) => s.addEventListener('click', () => go(i < cur ? -1 : 1)));
+    prev.addEventListener('click', () => go(-1)); next.addEventListener('click', () => go(1));
+    show();
+    if (still) return;
+    // the magazine leans toward the pointer
+    el.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      const r = el.getBoundingClientRect();
+      ry = ((e.clientX - r.left) / r.width - 0.5) * 14; rx = -((e.clientY - r.top) / r.height - 0.5) * 10;
+      book.style.setProperty('--rx', `${rx.toFixed(2)}deg`); book.style.setProperty('--ry', `${ry.toFixed(2)}deg`);
+    });
+    el.addEventListener('pointerleave', () => { book.style.setProperty('--rx', '0deg'); book.style.setProperty('--ry', '0deg'); });
+    // "printing" the cover: a blue sheet of characters wears away cell by cell when it comes into view
+    const cv = el.querySelector('.ink'); if (!cv) return;
+    const ctx = cv.getContext('2d');
+    const paint = () => {
+      const w = cv.offsetWidth, h = cv.offsetHeight, dpr = window.devicePixelRatio || 1;
+      cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const c = Math.max(8, w / 34), cols = Math.ceil(w / c), rows = Math.ceil(h / c);
+      ctx.fillStyle = '#0000ff'; ctx.fillRect(0, 0, w, h);
+      ctx.fillStyle = '#ffffff'; ctx.font = `${c * 0.9}px 'IBM Plex Mono', monospace`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      const cells = [];
+      for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) { ctx.fillText(GLYPHS[(x * 7 + y * 3) % GLYPHS.length], x * c + c / 2, y * c + c / 2); cells.push([x, y]); }
+      // order: a diagonal wave with noise, top-left first
+      cells.sort((a, b) => (a[0] + a[1] + Math.random() * 6) - (b[0] + b[1] + Math.random() * 6));
+      return { c, cells };
+    };
+    let job = null;
+    const run = () => {
+      const { c, cells } = job; const per = Math.ceil(cells.length / 50);
+      const tick = () => {
+        for (let i = 0; i < per && cells.length; i++) { const [x, y] = cells.shift(); ctx.clearRect(x * c - 0.5, y * c - 0.5, c + 1, c + 1); }
+        if (cells.length) this.magRaf = requestAnimationFrame(tick); else cv.remove();
+      };
+      this.magRaf = requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(() => {
+      job = paint();
+      this.mio = new IntersectionObserver((es) => { if (es[0].isIntersecting) { this.mio.disconnect(); setTimeout(run, 500); } }, { threshold: 0.4 });
+      this.mio.observe(el);
+    });
+  }
+  componentWillUnmount() { if (this.mio) this.mio.disconnect(); cancelAnimationFrame(this.magRaf); if (this.io) this.io.disconnect(); clearInterval(this.timer); cancelAnimationFrame(this.raf); }
+  onMove(e) {
+    if (!this.root) return;
+    const r = this.root.getBoundingClientRect();
+    const s = r.width / this.root.offsetWidth || 1; // the canvas may draw the page scaled
+    const x = (e.clientX - r.left) / s, y = (e.clientY - r.top) / s;
+    if (!this.mouse.inside) this.pts.forEach((p) => { p.x = x; p.y = y; });
+    this.mouse = { x, y, inside: true };
+    const t = `translate(${x}px, ${y}px)`;
+    if (this.cur) {
+      this.cur.style.transform = t;
+      this.cur.style.opacity = '1';
+      this.cur.classList.toggle('on-link', !!e.target.closest('a, button, input, textarea'));
+    }
+    if (this.spot) { this.spot.style.transform = t; this.spot.style.opacity = '1'; }
+  }
+  onLeave() {
+    this.mouse.inside = false;
+    if (this.cur) this.cur.style.opacity = '0';
+    if (this.spot) this.spot.style.opacity = '0';
+  }
+  scramble() {
+    if (this.timer || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let frame = 0;
+    this.timer = setInterval(() => {
+      frame++;
+      // columns lock in left to right; spaces never change, so the letters keep their shape
+      const locked = Math.floor((frame / FRAMES) * COLS);
+      const text = frame >= FRAMES ? FINAL : ART.map((line) => line.split('').map((c, i) =>
+        c === ' ' || i < locked ? c : pick()).join('')).join('\n');
+      this.setState({ text });
+      if (frame >= FRAMES) { clearInterval(this.timer); this.timer = null; }
+    }, 40);
+  }
+  renderVals() {
+    return {
+      title: this.state.text, scramble: () => this.scramble(),
+      rootRef: this.rootRef, curRef: this.curRef, spotRef: this.spotRef,
+      move: this.move, leave: this.leave, magRef: this.magRef, trail: this.trail, particles: this.particles, send: this.send,
+    };
+  }
+}
+</script>
+</body>
+</html>

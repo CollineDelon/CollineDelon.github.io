@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Contact — Colline Delon</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="dc-lite.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0000ff}
+a{color:#ffffff;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+.row,.card .ct{transition:padding .15s}
+.row:hover,.row:focus-visible,.card:hover .ct,.card:focus-visible .ct{padding-left:12px!important;text-decoration:none;outline:none}
+.row:hover span:first-child::before,.row:focus-visible span:first-child::before,.card:hover .ct span:first-child::before,.card:focus-visible .ct span:first-child::before{content:"> "}
+.card:hover{text-decoration:none}
+@media (hover:hover) and (pointer:fine){.fx-root,.fx-root a,.fx-root h1,.fx-root button,.fx-root input,.fx-root textarea{cursor:none!important}}
+@media not ((hover:hover) and (pointer:fine)){.fx{display:none}}
+.fx{position:absolute;left:0;top:0;pointer-events:none;opacity:0;will-change:transform;z-index:3}
+.cur{width:24px;height:24px;margin:-12px 0 0 -12px;font:400 40px/24px 'IBM Plex Mono',monospace;text-align:center;color:#fff;text-shadow:0 0 1px #0000ff,0 0 2px #0000ff}
+.cur span{display:block;transition:transform .2s}.cur.on-link span{transform:scale(1.8) rotate(45deg)}
+.fx-root>header,.fx-root>main,.mq{position:relative;z-index:1}
+.pt{position:absolute;z-index:0;pointer-events:none;line-height:1;opacity:0;animation:drift linear infinite}
+@keyframes drift{0%{transform:translateY(40px);opacity:0}20%,80%{opacity:.35}100%{transform:translateY(-100px);opacity:0}}
+.mq-track{animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.pt{animation:none;opacity:.3}.mq-track{animation:none}}
+.spot{width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,0) 65%);transition:opacity .3s}
+.trail{font-size:14px;line-height:1;margin:-7px 0 0 -4px}
+.cols{display:flex;gap:40px clamp(32px,5vw,80px)}
+@media (max-width:899px){.cols{flex-direction:column}.cols>*{flex:none!important;max-width:none!important;width:100%}}
+input,textarea{font:inherit;color:#fff;background:transparent;border:0;border-bottom:1px solid #fff;padding:12px 0;outline:none;width:100%;box-sizing:border-box;border-radius:0}
+input::placeholder,textarea::placeholder{color:#c7c7ff}input:focus,textarea:focus{border-bottom-width:2px}
+.copy{font:inherit;font-size:13px;color:#fff;background:none;border:0;padding:8px 2px;min-height:36px}.copy:hover{text-decoration:underline;text-underline-offset:4px}
+.dot{display:inline-block;animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}
+.clock{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;padding:12px 0;border-top:1px dashed rgba(255,255,255,.6);border-bottom:1px dashed rgba(255,255,255,.6)}
+.clock .time{margin-left:auto;font-variant-numeric:tabular-nums}
+.letter{margin:8px 0 0;font:400 clamp(11px,1.05vw,14px)/1.45 'IBM Plex Mono',monospace;white-space:pre;overflow:hidden;transition:transform .6s cubic-bezier(.7,0,.2,1),opacity .6s}
+.letter.fold{transform:scaleY(.08) scaleX(.4);opacity:0}
+.plane{position:absolute;left:30%;top:55%;font-size:22px;opacity:0;pointer-events:none;white-space:pre}
+.plane.go{animation:fly 1.6s cubic-bezier(.5,0,.6,1) .4s forwards}
+@keyframes fly{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(70vw,-260px) rotate(-14deg)}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}.letter{transition:none}.plane.go{animation:none}}
+
+.rv-on .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv-on .rv.in{opacity:1;transform:none}
+.rv-on h2.rv>span:nth-child(3){transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .3s}
+.rv-on h2.rv.in>span:nth-child(3){transform:none}
+.rv-on .card.rv>div:first-child{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1);transition-delay:calc(var(--d,0s) + .15s)}
+.rv-on .card.rv.in>div:first-child{clip-path:inset(0)}
+.rv-on .card.rv:hover>div:first-child{transform:scale(1.02)}
+.card>div:first-child{transition:transform .4s}
+</style>
+</helmet>
+<div class="fx-root" ref="{{ rootRef }}" onMouseMove="{{ move }}" onMouseLeave="{{ leave }}" style="position: relative; overflow: hidden; background: #0000ff; color: #ffffff; font-family: 'IBM Plex Mono', monospace; font-weight: 300; display: flex; flex-direction: column; gap: clamp(24px, 4vw, 40px); box-sizing: border-box; padding: clamp(20px, 3vw, 32px) clamp(20px, 4vw, 56px)">
+  <sc-for list="{{ particles }}" as="p" hint-placeholder-count="0"><span class="pt" style="{{ p.style }}" aria-hidden="true">{{ p.char }}</span></sc-for>
+  <header class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; font-size: 14px; border-bottom: 1px solid #ffffff; padding-bottom: 16px">
+    <a href="index.html" style="font-weight: 400; padding: 12px 0">Colline Delon</a>
+    <nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 0 24px">
+      <a href="apropos.html" style="padding: 12px 0">[01] ./à-propos</a>
+      <a href="projets.html" style="padding: 12px 0">[02] ./projets</a>
+      <a href="contact.html" aria-current="page" style="padding: 12px 0; text-decoration: underline; text-underline-offset: 4px">[03] ./contact</a>
+    </nav>
+  </header>
+
+  <main aria-labelledby="titre" style="display: flex; flex-direction: column; gap: clamp(28px, 3.5vw, 48px); container-type: inline-size">
+    <h1 class="rv" id="titre" aria-label="Contact" onMouseEnter="{{ scramble }}" style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-weight: 400; font-size: calc(100cqw / 43.6); line-height: 1.1; cursor: default"><span aria-hidden="true" style="display: block; white-space: pre">{{ title }}</span></h1>
+    <div class="cols" style="align-items: flex-start">
+      <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 40px; font-size: 15px">
+        <section class="rv" style="--d: 0.00s; display: flex; flex-direction: column; gap: 16px">
+          <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Écrire</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[01]</span></h2>
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px"><a class="mail" href="mailto:colline.delon@proton.me" style="font-size: clamp(17px, 2vw, 26px); font-weight: 400; overflow-wrap: anywhere">colline.delon@proton.me</a><button type="button" class="copy">[ copier ]</button></div>
+          <p class="avail" style="margin: 0"><span class="dot" aria-hidden="true">●</span> Disponible pour un stage du 22 mars au 11 juin 2027</p>
+          <div class="clock" aria-hidden="true"><span>Toulouse, France</span><span>43°36′N · 1°26′E</span><span class="time">--:--:--</span></div>
+        </section>
+        <section class="rv" style="--d: 0.10s; display: flex; flex-direction: column; gap: 16px">
+          <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Liens</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[02]</span></h2>
+          <nav aria-label="Liens" style="display: flex; flex-direction: column">
+          <a class="row rv" href="#" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #ffffff"><span>./linkedin</span><span>[lien]</span></a>
+          <a class="row rv" href="assets/CV-Colline-Delon.pdf" download="CV-Colline-Delon.pdf" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #ffffff; border-bottom: 1px solid #ffffff"><span>./cv.pdf</span><span>[↓]</span></a>
+          </nav>
+        </section>
+        <p class="rv" style="--d: .2s; margin: 0; line-height: 1.6">Si mon profil vous intéresse, n’hésitez surtout pas à m’envoyer un petit message ! ;-)</p>
+      </div>
+      <form onSubmit="{{ send }}" aria-label="Formulaire de contact" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px; font-size: 15px">
+        <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Message</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[03]</span></h2>
+        <label class="rv" style="--d: 0.10s; display: flex; flex-direction: column; gap: 4px"><span>&gt; nom</span><input type="text" name="nom" autocomplete="name" placeholder="Votre nom"></label>
+        <label class="rv" style="--d: 0.20s; display: flex; flex-direction: column; gap: 4px"><span>&gt; email</span><input type="email" name="email" autocomplete="email" placeholder="votre@email.fr"></label>
+        <label class="rv" style="--d: 0.30s; display: flex; flex-direction: column; gap: 4px"><span>&gt; message</span><textarea name="message" rows="5" placeholder="Votre message" style="resize: vertical"></textarea></label>
+        <div class="rv letter-w" style="--d: .35s; position: relative">
+          <span style="font-size: 12px">aperçu de votre lettre</span>
+          <pre class="letter" aria-hidden="true"></pre>
+          <span class="plane" aria-hidden="true">--=&gt;</span>
+        </div>
+        <div class="rv" style="--d: .4s; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px"><button type="submit" style="font: inherit; font-weight: 400; background: #ffffff; color: #0000ff; border: 0; padding: 14px 24px; min-height: 44px">[ envoyer ]</button><span class="fstat" role="status" style="font-size: 13px">Le bouton ouvre votre messagerie avec le message prérempli.</span></div>
+      </form>
+    </div>
+  </main>
+
+  <div class="fx spot" ref="{{ spotRef }}" aria-hidden="true"></div>
+  <sc-for list="{{ trail }}" as="t" hint-placeholder-count="0"><span class="fx trail" ref="{{ t.ref }}" aria-hidden="true"></span></sc-for>
+  <div class="fx cur" ref="{{ curRef }}" aria-hidden="true"><span>*</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1250}}'>
+// "Contact" in the FIGlet 3-D font (asciiart.fr), same character size as the home title
+const ART = ["   ******                      **                       **  ", "  **////**                    /**                      /**  ", " **    //   ******  *******  ******  ******    *****  ******", "/**        **////**//**///**///**/  //////**  **///**///**/ ", "/**       /**   /** /**  /**  /**    ******* /**  //   /**  ", "//**    **/**   /** /**  /**  /**   **////** /**   **  /**  ", " //****** //******  ***  /**  //** //********//*****   //** ", "  //////   //////  ///   //    //   ////////  /////     //  "];
+const FINAL = ART.join('\n');
+const COLS = ART[0].length;
+const GLYPHS = '!<>-_\\/[]{}=+*^?#;:01ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const FRAMES = 20;
+const TRAIL = 14;
+const pick = () => GLYPHS[Math.floor(Math.random() * GLYPHS.length)];
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { text: FINAL };
+    this.mouse = { x: 0, y: 0, inside: false };
+    this.pts = Array.from({ length: TRAIL }, () => ({ x: 0, y: 0 }));
+    this.els = [];
+    const rnd = (a, b) => a + Math.random() * (b - a);
+    this.particles = Array.from({ length: 36 }, () => ({
+      char: pick(),
+      style: { left: `${rnd(0, 98)}%`, top: `${rnd(0, 95)}%`, fontSize: `${Math.round(rnd(10, 22))}px`, animationDuration: `${rnd(8, 18)}s`, animationDelay: `-${rnd(0, 18)}s` },
+    }));
+    this.trail = this.pts.map((_, i) => ({ ref: (el) => { this.els[i] = el; if (el) el.textContent = pick(); } }));
+    this.rootRef = (el) => { this.root = el; };
+    this.curRef = (el) => { this.cur = el; };
+    this.spotRef = (el) => { this.spot = el; };
+    this.move = (e) => this.onMove(e);
+    this.leave = () => this.onLeave();
+    this.send = (e) => this.onSend(e); // opens the visitor's mail app with the message filled in
+  }
+  // scroll reveal: elements marked .rv slide in once they enter the view; the title scrambles as it appears
+  setupReveal() {
+    const root = this.root;
+    if (!root || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    root.classList.add('rv-on');
+    this.io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      this.io.unobserve(e.target);
+      if (e.target.tagName === 'H1') this.scramble();
+    }), { threshold: 0.12 });
+    root.querySelectorAll('.rv').forEach((el) => this.io.observe(el));
+  }
+  componentDidMount() {
+    this.setupReveal();
+    this.initContact();
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let tick = 0;
+    const step = () => {
+      tick++;
+      const m = this.mouse;
+      this.pts.forEach((p, i) => {
+        const lead = i === 0 ? m : this.pts[i - 1];
+        p.x += (lead.x - p.x) * 0.35;
+        p.y += (lead.y - p.y) * 0.35;
+        const el = this.els[i];
+        if (!el) return;
+        const dist = Math.hypot(m.x - p.x, m.y - p.y);
+        el.style.opacity = m.inside ? String((1 - i / TRAIL) * 0.9 * Math.min(1, dist / 24)) : '0';
+        el.style.transform = `translate(${p.x}px, ${p.y}px)`;
+        if ((tick + i) % 5 === 0) el.textContent = pick();
+      });
+      this.raf = requestAnimationFrame(step);
+    };
+    this.raf = requestAnimationFrame(step);
+  }
+  letterText() {
+    const f = this.form; if (!f) return '';
+    const W = 40, inner = W - 4;
+    const nom = f.nom.value.trim() || 'Votre nom', mail = f.email.value.trim() || 'votre@email.fr';
+    const words = (f.message.value.trim() || 'Votre message…').split(/\s+/);
+    const rows = []; let cur = '';
+    words.forEach((w) => { while (w.length > inner) { if (cur) { rows.push(cur); cur = ''; } rows.push(w.slice(0, inner)); w = w.slice(inner); } if ((cur + ' ' + w).trim().length > inner) { rows.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); });
+    if (cur) rows.push(cur);
+    const body = rows.slice(0, 6); if (rows.length > 6) body[5] = body[5].slice(0, inner - 1) + '…';
+    while (body.length < 4) body.push('');
+    const pad = (t) => `| ${t.slice(0, inner).padEnd(inner)} |`;
+    const line = '-'.repeat(W - 2);
+    return [`.${line}.`, pad('À  : Colline Delon'), pad(`De : ${nom}`.slice(0, inner)), pad(`     <${mail}>`.slice(0, inner)), `|${line}|`, ...body.map(pad), `'${line}'`].join('\n');
+  }
+  initContact() {
+    const root = this.root; if (!root) return;
+    this.form = root.querySelector('form');
+    const pre = root.querySelector('.letter');
+    const upd = () => { pre.textContent = this.letterText(); };
+    this.form.addEventListener('input', upd); upd();
+    const time = root.querySelector('.time');
+    const tick = () => { time.textContent = new Date().toLocaleTimeString('fr-FR', { timeZone: 'Europe/Paris' }); };
+    tick(); this.clockT = setInterval(tick, 1000);
+    const copy = root.querySelector('.copy');
+    copy.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText('colline.delon@proton.me'); copy.textContent = '[ copié ✓ ]'; }
+      catch (err) { copy.textContent = '[ sélectionnez l’adresse ]'; }
+      setTimeout(() => { copy.textContent = '[ copier ]'; }, 2000);
+    });
+  }
+  onSend(e) {
+    e.preventDefault();
+    const f = this.form, root = this.root;
+    const nom = f.nom.value.trim(), mail = f.email.value.trim(), msg = f.message.value.trim();
+    const stat = root.querySelector('.fstat');
+    if (!msg) { stat.textContent = 'Écrivez d’abord votre message.'; f.message.focus(); return; }
+    const subject = `Contact portfolio${nom ? ' — ' + nom : ''}`;
+    const body = `${msg}\n\n${nom}${mail ? ' · ' + mail : ''}`;
+    const pre = root.querySelector('.letter'), plane = root.querySelector('.plane');
+    pre.classList.add('fold'); plane.classList.remove('go'); void plane.offsetWidth; plane.classList.add('go');
+    stat.textContent = 'Votre messagerie s’ouvre avec le message prêt à partir.';
+    setTimeout(() => { window.location.href = `mailto:colline.delon@proton.me?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`; }, 900);
+    setTimeout(() => { pre.classList.remove('fold'); plane.classList.remove('go'); }, 2600);
+  }
+  componentWillUnmount() { clearInterval(this.clockT); if (this.io) this.io.disconnect(); clearInterval(this.timer); cancelAnimationFrame(this.raf); }
+  onMove(e) {
+    if (!this.root) return;
+    const r = this.root.getBoundingClientRect();
+    const s = r.width / this.root.offsetWidth || 1; // the canvas may draw the page scaled
+    const x = (e.clientX - r.left) / s, y = (e.clientY - r.top) / s;
+    if (!this.mouse.inside) this.pts.forEach((p) => { p.x = x; p.y = y; });
+    this.mouse = { x, y, inside: true };
+    const t = `translate(${x}px, ${y}px)`;
+    if (this.cur) {
+      this.cur.style.transform = t;
+      this.cur.style.opacity = '1';
+      this.cur.classList.toggle('on-link', !!e.target.closest('a, button, input, textarea'));
+    }
+    if (this.spot) { this.spot.style.transform = t; this.spot.style.opacity = '1'; }
+  }
+  onLeave() {
+    this.mouse.inside = false;
+    if (this.cur) this.cur.style.opacity = '0';
+    if (this.spot) this.spot.style.opacity = '0';
+  }
+  scramble() {
+    if (this.timer || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let frame = 0;
+    this.timer = setInterval(() => {
+      frame++;
+      // columns lock in left to right; spaces never change, so the letters keep their shape
+      const locked = Math.floor((frame / FRAMES) * COLS);
+      const text = frame >= FRAMES ? FINAL : ART.map((line) => line.split('').map((c, i) =>
+        c === ' ' || i < locked ? c : pick()).join('')).join('\n');
+      this.setState({ text });
+      if (frame >= FRAMES) { clearInterval(this.timer); this.timer = null; }
+    }, 40);
+  }
+  renderVals() {
+    return {
+      title: this.state.text, scramble: () => this.scramble(),
+      rootRef: this.rootRef, curRef: this.curRef, spotRef: this.spotRef,
+      move: this.move, leave: this.leave, trail: this.trail, particles: this.particles, send: this.send,
+    };
+  }
+}
+</script>
+</body>
+</html>
