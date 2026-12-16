@@ -1,6 +1,8 @@
-Colline Delon Portefolio
+# Bonjour, moi c'est Colline 👋
 
-→ [Voir mon portfolio](https://collinedelon.github.io/)
+Étudiante en 3ᵉ année de **BUT Information-Communication**, parcours *Information Numérique dans les Organisations*, à l'IUT Paul Sabatier (Toulouse). Formée au graphisme et à l'imprimé (Bac Pro RPIP, BTS ERPC).
+
+### → [Voir mon portfolio](https://collinedelon.github.io/)
 
 | | |
 |---|---|

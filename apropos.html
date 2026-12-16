@@ -42,7 +42,7 @@ input::placeholder,textarea::placeholder{color:#c7c7ff}input:focus,textarea:focu
 .rv-on .card.rv.in>div:first-child{clip-path:inset(0)}
 .rv-on .card.rv:hover>div:first-child{transform:scale(1.02)}
 .card>div:first-child{transition:transform .4s}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #fff;border-bottom:1px solid #fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #fff;border-bottom:1px solid #fff}
 .stats>div{display:flex;flex-direction:column;gap:6px;padding:18px 16px;border-left:1px solid #fff}.stats>div:first-child{border-left:0;padding-left:0}
 .stats b{font-weight:300;font-size:clamp(30px,4vw,56px);line-height:1;font-variant-numeric:tabular-nums}.stats span{font-size:12px}
 @media (max-width:699px){.stats{grid-template-columns:repeat(2,1fr)}.stats>div:nth-child(3){border-left:0;padding-left:0}.stats>div:nth-child(n+3){border-top:1px solid #fff}}
@@ -80,7 +80,7 @@ input::placeholder,textarea::placeholder{color:#c7c7ff}input:focus,textarea:focu
 
   <main aria-labelledby="titre" style="display: flex; flex-direction: column; gap: clamp(28px, 3.5vw, 48px); container-type: inline-size">
     <h1 class="rv" id="titre" aria-label="À propos" onMouseEnter="{{ scramble }}" style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-weight: 400; font-size: calc(100cqw / 43.6); line-height: 1.1; cursor: default"><span aria-hidden="true" style="display: block; white-space: pre">{{ title }}</span></h1>
-    <div class="stats rv"><div><b data-n="6">0</b><span>projets présentés</span></div><div><b data-n="3">0</b><span>diplômes &amp; formations</span></div><div><b data-n="39">0</b><span>compétences</span></div><div><b data-n="2027">0</b><span>stage du 22/03 au 11/06</span></div></div>
+    <div class="stats rv"><div><b data-n="6">0</b><span>projets présentés</span></div><div><b data-n="3">0</b><span>diplômes &amp; formations</span></div><div><b data-n="39">0</b><span>compétences</span></div></div>
     <div class="cols">
       <figure class="rv" style="flex: 0 1 440px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
         <div class="portrait" role="img" aria-label="Portrait de Colline Delon" style="position: relative; aspect-ratio: 3 / 4; container-type: inline-size; overflow: hidden">
@@ -158,17 +158,16 @@ input::placeholder,textarea::placeholder{color:#c7c7ff}input:focus,textarea:focu
                  ..              .--...=*#****=:-=:.:: . ......:.-+:. ...      -=====++==+</pre>
         </div>
         <figcaption style="font-size: 12px; display: flex; justify-content: space-between; gap: 12px"><span>portrait.jpg → ascii</span><span class="scanl" aria-hidden="true">90 × 72</span></figcaption>
-        <a href="assets/CV-Colline-Delon.pdf" download="CV-Colline-Delon.pdf" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; background: #ffffff; color: #0000ff; padding: 14px 24px; min-height: 44px; box-sizing: border-box; font-weight: 400; text-decoration: none"><span aria-hidden="true">[↓]</span><span>Télécharger mon CV</span><span style="font-size: 12px">PDF · 92 Ko</span></a>
       </figure>
       <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 40px; font-size: 15px; line-height: 1.6">
         <section class="rv" style="--d: 0.10s; display: flex; flex-direction: column; gap: 12px">
           <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Qui suis-je</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[01]</span></h2>
           <p style="margin: 0">Étudiante en 3<sup>e</sup> année de <b>BUT Information-Communication</b>, parcours <b>Information Numérique dans les Organisations</b>, à l’IUT Université Paul Sabatier (Toulouse). Passionnée par l’informatique et la communication, je m’intéresse aux enjeux du numérique et de la gestion de l’information au sein des organisations.</p>
-          <p style="margin: 0">Formée au graphisme et à l’imprimé, je cherche un <b>stage du 22 mars au 11 juin 2027</b>, pour découvrir concrètement les enjeux du terrain et transformer mes connaissances en compétences.</p>
+          <p style="margin: 0">Formée au graphisme et à l’imprimé, j’associe aujourd’hui création visuelle et organisation de l’information, pour rendre chaque contenu clair et utile.</p>
         </section>
         <section class="rv" style="--d: 0.18s; display: flex; flex-direction: column; gap: 12px">
           <h2 class="rv" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase"><span aria-hidden="true">*</span><span>Parcours</span><span aria-hidden="true" style="flex: 1; border-top: 1px dashed rgba(255, 255, 255, 0.6)"></span><span aria-hidden="true">[02]</span></h2>
-          <div class="tline rv" aria-hidden="true"><div class="seg" style="--w: 3"><span class="sy">2020</span><span class="sb"></span><span class="sl">Bac Pro RPIP</span></div><div class="seg" style="--w: 2"><span class="sy">2023</span><span class="sb"></span><span class="sl">BTS ERPC</span></div><div class="seg" style="--w: 2"><span class="sy">2025</span><span class="sb"></span><span class="sl">BUT Info-Com</span></div><div class="seg end"><span class="sy">2027</span><span class="sl">stage &gt;_</span></div></div>
+          <div class="tline rv" aria-hidden="true"><div class="seg" style="--w: 3"><span class="sy">2020</span><span class="sb"></span><span class="sl">Bac Pro RPIP</span></div><div class="seg" style="--w: 2"><span class="sy">2023</span><span class="sb"></span><span class="sl">BTS ERPC</span></div><div class="seg" style="--w: 2"><span class="sy">2025</span><span class="sb"></span><span class="sl">BUT Info-Com</span></div><div class="seg end"><span class="sy">2026</span><span class="sl">aujourd’hui &gt;_</span></div></div>
           <div>
             <div class="rv" style="--d: 0.00s; display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #ffffff"><span style="display: flex; flex-direction: column; gap: 2px"><span>BUT Information-Communication — parcours INO</span><span style="font-size: 13px">IUT Université Paul Sabatier, Toulouse</span></span><span style="white-space: nowrap">2025/27</span></div>
             <div class="rv" style="--d: 0.10s; display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #ffffff"><span style="display: flex; flex-direction: column; gap: 2px"><span>BTS ERPC — Étude de Réalisation d’un Produit de Communication</span><span style="font-size: 13px">Lycée Stéphane Hessel, Toulouse</span></span><span style="white-space: nowrap">2023/25</span></div>
